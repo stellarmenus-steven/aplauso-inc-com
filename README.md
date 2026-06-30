@@ -8,7 +8,7 @@ A single-page static marketing site for Aplauso Inc., built with plain HTML and 
 .
 ├── index.html          # Home: header, Who We Are, Our Brands, Get in Touch, footer
 ├── privacy.html        # Privacy Policy
-├── terms.html          # Terms of Use (governed by Massachusetts law)
+├── terms.html          # Terms of Use (governed by Wyoming law)
 ├── 404.html            # Not-found page
 ├── css/
 │   └── styles.css      # All styles + brand color scheme
